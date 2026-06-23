@@ -13,34 +13,22 @@ When a new FRC game drops, help the team quickly:
 ## Files in This Vault
 
 - **Winners.md** — Championship-winning and finalist alliance rosters by year, with dynasty and strategy notes
-
-## FRC Subsystem Reference
-
-### Drive Train
-always gonna be swerve
-
-### Game Piece Handling
-- Ground intake vs. human player station — ground intake is higher-risk but more autonomous-friendly
-- Flywheel / catapult / puncher for launching
-- Elevator, arm, or telescoping for placement tasks
-- Wrist + end effector for precise manipulation
-
-### Endgame
-- Climb type: fixed bar, traversal, chain hooks, cage climbs
-- Buddy climb (carrying alliance partners) — high RP/point value when available
-- Parking fallbacks for lower-capability robots
+- **Game Archetypes.md** — Classification framework and decision flow; links to the two archetype detail files
+- **Shooter Games.md** — Shooter archetype in depth: goal geometry, flywheel design, cycle time targets, common mistakes
+- **Pick and Place Games.md** — Placement archetype in depth: elevator sizing math, precision constraints, tier 1 vs. tier 2 scoring analysis
+- **games/** — Per-game geometry files (field dimensions, heights, clearances, reach analysis)
 
 ## How to Help with Subsystem Decisions
 
-When analyzing a new game:
-- **Identify the highest-value scoring action** — that's where cycle time matters most
-- **Auto period is highest ROI** — autonomous scoring is worth disproportionately more in alliance standings
-- **Reliability beats capability** — a mechanism that works 90% of the time outperforms one that works 50% with higher ceiling
-- **Reference Winners.md** for teams that have won with similar game structures (shooting games, placement games, traversal endgames)
-- **Flag weight and CG implications** when combining multiple subsystems
-- **Consider alliance roles** — robots that can play multiple roles get picked; specialists that excel at one thing also get picked; robots that do everything mediocrely don't
+**Start with Game Archetypes.md.** It contains a classification framework: identify whether the new game is a shooter game, a pick-and-place game, or a hybrid — then the meta subsystems for that archetype follow directly.
 
-Think of a better systems for helping subsystem decisions.
+Quick rules that apply to every game:
+- **Swerve drive** — always. No exceptions at competitive level post-2022.
+- **Reach the highest node** — in placement games, the top target has been decisive every year. If you can't reach it, you're competing for scraps.
+- **Clear the goal lip** — in shooter games, the geometry of the goal (height of front edge) determines your minimum launch angle. Design around that first.
+- **Build the endgame climber** — every game since 2018 has had 20–30+ pts in endgame. It's almost always worth it.
+- **Reliability > ceiling** — a mechanism that works 90% of the time outperforms one that works 50% with a higher theoretical maximum.
+- **Auto period ROI is highest** — autonomous points are disproportionately valuable in seeding and ranking point accumulation.
 
 ## Reading Winners.md for Strategy
 

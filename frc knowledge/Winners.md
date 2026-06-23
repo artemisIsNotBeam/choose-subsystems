@@ -4,78 +4,101 @@ Championship-winning and finalist alliances by year. Use this to identify dynast
 
 ---
 
-## Dynasty Teams (Multiple Finals Appearances)
+## Dynasty Teams (3+ Finals Appearances)
 
-| Team | Name | Finals Appearances |
-|------|------|--------------------|
-| 1323 | MadTown Robotics | 2019, 2023, 2025, 2026 |
-| 4414 | HighTide | 2023, 2026 |
-| 254 | The Cheesy Poofs | 2018, 2022 |
-| 5026 | Iron Panthers | 2019, 2025 |
+| Team | Name | Appearances |
+|------|------|-------------|
+| 1323 | MadTown Robotics | W: 2019H, 2023, 2025, 2026 · F: 2024 |
+| 254 | The Cheesy Poofs | W: 2018H, 2022 · F: 2019H, 2024 |
+| 4414 | HighTide | W: 2023, 2026 · F: 2022, 2025 |
+| 2910 | Jack in the Bot | W: 2025 · F: 2018H, 2026 |
 
 ---
 
 ## 2026 — Rebuilt
 
-**Winning Alliance**
+[[games/2026 Rebuilt|Game rundown →]]
+
+**Winning Alliance (Daly)**
 - 4414 · HighTide · Ventura, CA
 - 1323 · MadTown Robotics · Madera, CA
 - 4065 · Nerds of Prey · Minneola, FL
 
-**Finalist Alliance**
-- 1538 · The Holy Cows · San Diego, CA
+**Finalist Alliance (Newton)**
+- 868 · TechHOUNDS · Westfield, IN
+- 2046 · Bear Metal · Bellevue, WA
+- 2910 · Jack in the Bot · Mill Creek, WA
 
 ---
 
 ## 2025 — Reefscape
 
-**Winning Alliance**
+[[games/2025 Reefscape|Game rundown →]]
+
+**Winning Alliance (Newton)**
 - 1323 · MadTown Robotics · Madera, CA
 - 2910 · Jack in the Bot · Mill Creek, WA
 - 4272 · Maverick Robotics · Lafayette, IN
 
-**Finalist Alliance**
-- 5026 · Iron Panthers · Burlingame, CA
+**Finalist Alliance (Hopper)**
+- 1690 · Orbit · Binyamina, Israel
+- 2073 · EagleForce
+- 4414 · HighTide · Ventura, CA
 
 ---
 
 ## 2024 — Crescendo
 
-**Winning Alliance**
+[[games/2024 Crescendo|Game rundown →]]
+
+**Winning Alliance (Milstein)**
 - 1690 · Orbit · Binyamina, Israel
 - 4522 · Team SCREAM · Sedalia, MO
-- 9432 · Team 8-Bit · Phoenix, AZ
-
-**Finalist Alliance**
 - 321 · RoboLancers · Philadelphia, PA
+- 9432 · Team 8-Bit · Phoenix, AZ *(4th alliance member)*
+
+**Finalist Alliance (Carver)**
+- 294 · Beach Cities Robotics · Hermosa Beach, CA
+- 1323 · MadTown Robotics · Madera, CA
+- 254 · The Cheesy Poofs · San Jose, CA
 
 ---
 
 ## 2023 — Charged Up
 
-**Winning Alliance**
-- 1323 · MadTown Robotics · Madera, CA
-- 4414 · HighTide · Ventura, CA
-- 4096 · Ctrl-Z · Champaign, IL
+[[games/2023 Charged Up|Game rundown →]]
 
-**Finalist Alliance**
-- 2609 · BeaverworX · Guelph, Ontario, Canada
+**Winning Alliance (Hopper)**
+- 1323 · MadTown Robotics · Madera, CA
+- 4096 · Ctrl-Z · Champaign, IL
+- 4414 · HighTide · Ventura, CA
+
+**Finalist Alliance (Daly)**
+- 5460 · Strike Zone
+- 125 · NUTRONs
+- 870 · TEAM R.I.C.E.
 
 ---
 
 ## 2022 — Rapid React
 
-**Winning Alliance**
-- 1619 · Up-A-Creek Robotics · Longmont, CO
-- 254 · The Cheesy Poofs · San Jose, CA
-- 3175 · Knight Vision · Grosse Pointe Woods, MI
+[[games/2022 Rapid React|Game rundown →]]
 
-**Finalist Alliance**
+**Winning Alliance (Galileo)**
+- 1619 · Up-A-Creek Robotics · Longmont, CO
 - 6672 · Fusion Corps · Irving, TX
+- 254 · The Cheesy Poofs · San Jose, CA
+
+**Finalist Alliance (Turing)**
+- 4099 · The Falcons
+- 1577 · Steampunk · Israel
+- 4414 · HighTide · Ventura, CA
 
 ---
 
 ## 2021 — Infinite Recharge at Home
+
+[[games/2021 Infinite Recharge at Home|Game rundown →]]
 
 Championship held as a virtual skills-based event due to COVID-19. No traditional alliance finals.
 
@@ -83,52 +106,66 @@ Championship held as a virtual skills-based event due to COVID-19. No traditiona
 
 ## 2020 — Infinite Recharge
 
+[[games/2020 Infinite Recharge|Game rundown →]]
+
 Championship cancelled due to COVID-19 pandemic.
 
 ---
 
 ## 2019 — Destination: Deep Space
 
+[[games/2019 Destination Deep Space|Game rundown →]]
+
 Two championship locations (Houston and Detroit).
 
-**Houston — Winning Alliance**
+**Houston — Winning Alliance (Newton)**
 - 973 · Greybots · Atascadero, CA
 - 1323 · MadTown Robotics · Madera, CA
 - 5026 · Iron Panthers · Burlingame, CA
 
-**Houston — Finalist Alliance**
-- 4201 · The Vitruvian Bots · El Segundo, CA
+**Houston — Finalist Alliance (Turing)**
+- 3310 · Black Hawk Robotics
+- 6986 · PPT bots
+- 254 · The Cheesy Poofs · San Jose, CA
 
-**Detroit — Winning Alliance**
+**Detroit — Winning Alliance (Archimedes)**
+- 930 · Mukwonago BEARs · Mukwonago, WI
+- 1310 · Runnymede Robotics
+- 5406 · Celt-X · Quebec, Canada
+
+**Detroit — Finalist Alliance (Darwin)**
 - 3707 · Brighton TechnoDogs · Brighton, MI
 - 217 · ThunderChickens · Sterling Heights, MI
 - 4481 · Team Rembrandts · Eindhoven, Netherlands
-
-**Detroit — Finalist Alliance**
-- 1218 · SCH Vulcan Robotics · Philadelphia, PA
 
 ---
 
 ## 2018 — FIRST Power Up
 
+[[games/2018 FIRST Power Up|Game rundown →]]
+
 Two championship locations (Houston and Detroit).
 
-**Houston — Winning Alliance**
+**Houston — Winning Alliance (Hopper)**
 - 254 · The Cheesy Poofs · San Jose, CA
 - 148 · The Robowranglers · Greenville, TX
 - 2976 · Spartabots · Sammamish, WA
 
 **Houston — Finalist Alliance**
-- 3075 · Ha-Dream Team · Hod-Ha'Sharon, Israel
+- 4911 · CyberKnights
+- 5006 · Apophis
+- 2910 · Jack in the Bot · Mill Creek, WA
 
-**Detroit — Winning Alliance**
-- 2767 · Stryke Force · Kalamazoo, MI
-- 27 · Team RUSH · Clarkston, MI
-- 2708 · Lake Effect Robotics · Kingston, Ontario, Canada
-
-**Detroit — Finalist Alliance**
+**Detroit — Winning Alliance (Daly)**
 - 4027 · Centre County 4-H Robotics · State College, PA
+- 27 · Team RUSH · Clarkston, MI
+- 2767 · Stryke Force · Kalamazoo, MI
+
+**Detroit — Finalist Alliance (Carson)**
+- 217 · ThunderChickens · Sterling Heights, MI
+- 4967 · That ONE Team
+- 3357 · COMETS
 
 ---
 
-*Finalist alliances may be incomplete. Verify against The Blue Alliance (thebluealliance.com) before using for analysis.*
+*Source: [The Blue Alliance](https://thebluealliance.com) / [FRC Events](https://frc-events.firstinspires.org)*
