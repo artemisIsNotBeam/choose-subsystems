@@ -17,6 +17,8 @@ When a new FRC game drops, help the team quickly:
 - **Shooter Games.md** — Shooter archetype in depth: goal geometry, flywheel design, cycle time targets, common mistakes
 - **Pick and Place Games.md** — Placement archetype in depth: elevator sizing math, precision constraints, tier 1 vs. tier 2 scoring analysis
 - **games/** — Per-game geometry files (field dimensions, heights, clearances, reach analysis)
+- **Subsystems.md** — Index of mechanism deep-dives (elevator, shooter, intake, end effector, climber, swerve)
+- **Robots.md** — Index of notable team/robot highlights (1323, 254, 4414, 2910, 1690, 6328, 148)
 
 ## How to Help with Subsystem Decisions
 
